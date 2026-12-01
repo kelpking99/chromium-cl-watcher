@@ -794,11 +794,17 @@
       "e05571df576313fc14a5b914f2ff2497ca31d626",
       "b3248cbb07a0d73b336d2b5d995cec5f104ef12c",
       "470f71a957607a65de494c637b05b920a3fabe1e",
-      "fd2df973bb6471a0becfaaf53493fe6060a0ca5f"
+      "fd2df973bb6471a0becfaaf53493fe6060a0ca5f",
+      "d2604ad5d3e80411ed5b4ecdd4b04dd1e04f9c5e",
+      "441d2764e37ed1d4b383ef76d4a9086b2d915da4",
+      "c522ea7d69cd246e0fd1fe9e70f88aba60926987",
+      "06b6710057123dea4cff32219040e9f3e126805a"
     ],
     "number": 8860800,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1524878": 1
+    },
     "subject": "[CUJ] Register PrintPreviewJourney and Add UMA Telemetry"
   },
   "chromium%2Fsrc~8883902": {
