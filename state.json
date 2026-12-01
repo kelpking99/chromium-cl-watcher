@@ -796,11 +796,17 @@
       "58b90af32f2116df6a449db5d158cb9ec8b86f3d",
       "923ee2a2b2e7a9089a028b60708c53ae6e1e8f15",
       "a2bb91406831d22233a7bc1e40ac204912b40f19",
-      "1664bf40db8851d55895920f20d523040f6b4382"
+      "1664bf40db8851d55895920f20d523040f6b4382",
+      "41fc8663d4731deea88f6395dc5a06b3eb399310",
+      "2a93d4af27acfeceec73199d9268c49e3f00a3aa",
+      "90b3e14f34da3692bb3cdbc8b0f21ea9abea1a32",
+      "4ed167ffc66d7cad11543ad18ddb3e91f48f6cb3",
+      "6c836ebf5dd6ee780484a3d8ed002bd747fe0c51",
+      "6495a01a503c8e28d4b536a9222b7b5cc7db4486"
     ],
     "number": 8883902,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[Focus] Remove Expired Focus Mode chrome://flags Entries"
+    "subject": "[Focus] Extend Tab Groups Focusing and Focus Selection Flag Expirations"
   }
 }
