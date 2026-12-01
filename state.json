@@ -866,5 +866,18 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "Prevent invalid-URL tabs from persisting or loading in TabRestoreService"
+  },
+  "chromium%2Fsrc~8893346": {
+    "comment_ids": [],
+    "message_ids": [
+      "56436994286cb48b919cfd28a55168925064a5dd",
+      "587e0127f8b71e424672a0f0773be575f9f0a785",
+      "c70111e2fbc438bd4bc90a8da6de78b910e9c519",
+      "49e5ab8cd1c318158b44cec5d7b8f9d5336fac17"
+    ],
+    "number": 8893346,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Remove 20 DanglingUntriaged annotations in chrome/browser/ui/views/tabs"
   }
 }
