@@ -936,7 +936,9 @@
       "ba8cfdd2656419cd84702ec703120eebfda18f0e",
       "f1f0932d45d109d63cd87d89dcbf263151103b4b",
       "de0175f697b36490ac81b22fcc30db77062df61e",
-      "4eb4c9b706e014c0962e2437ebcf656d91c18a8b"
+      "4eb4c9b706e014c0962e2437ebcf656d91c18a8b",
+      "0474fab5ed919260d393241d499c9c897cb60963",
+      "b2582ad9ed232bb6eef67a1e4a156239fc583425"
     ],
     "number": 8887740,
     "plus_ones": [],
@@ -968,11 +970,15 @@
       "6ccec31b0ed78d6a5339e2f764f7545acc8dd184",
       "c6ca8d4eb2d83e0c9e08d772ef28e919c56894b8",
       "17d4cc154b384c5834b904278c8621b465422383",
-      "df3f04b901634f15fe96f36b1b6fb9ec76fdd0da"
+      "df3f04b901634f15fe96f36b1b6fb9ec76fdd0da",
+      "5502d0a8e6f302a985e55420a36deffabcf32723",
+      "47f15943f667c9fc5e07686c966d9c8b231af940"
     ],
     "number": 8889791,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1524878": 1
+    },
     "subject": "[CUJ] Complete CustomizeChromeJourney on Any Customization"
   },
   "chromium%2Fsrc~8893147": {
