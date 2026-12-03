@@ -1064,11 +1064,18 @@
       "b8e4a2ebf21e9b27764659c778a040ba07dccda4",
       "a3afaadc0a278052a307268a4d2ce65ac2293fc1",
       "a6cb82100527c30d9e90731f5b28f8722400b4ee",
-      "dbc3a2cc243a077cb0b935df989292662ca44b23"
+      "dbc3a2cc243a077cb0b935df989292662ca44b23",
+      "6d62e1b85c2a1ded95a390e5a1af82eb6ee9cb1a",
+      "69801b697e02a093008daa8fe8030cd45f925ddc",
+      "7e3867da91abb21011c961dc572dd7b7c752ec42",
+      "bbf0de5f5b90b22e0e76a3e3e5d15cd04fbf3ec4",
+      "abd0f17bec35e10bef160389dc43c45ebbe0d230"
     ],
     "number": 8895491,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1524878": 1
+    },
     "subject": "[CUJ] Add Edit PDF Controller and Custom Event IDs"
   },
   "chromium%2Fsrc~8895867": {
@@ -1113,11 +1120,14 @@
       "4e05c16ba543bcb8d8df6ec52459dafd3d90128d",
       "ce23d60ad5f53abd7d2810c246687a835a799855",
       "85fbd394d40f6ab48dbb620feaed73df2bef0d05",
-      "297569c434e10875c30ad6a96d53b8aab201fed6"
+      "297569c434e10875c30ad6a96d53b8aab201fed6",
+      "b077b3f072301f97e947f9a143350feb6ce765d6"
     ],
     "number": 8899486,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1549274": 1
+    },
     "subject": "[Focus] Show Exit Toast on Forceful Focus Mode Exits"
   },
   "chromium%2Fsrc~8902024": {
