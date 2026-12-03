@@ -1043,12 +1043,14 @@
       "0cd214b19b68843e139b07f284b41fc8bd2b1849",
       "d640ff8fd8aa54f815b24d2b4e44f778be35aef5",
       "0a7edfc176e6fe1f2d9b709193c8c96b6fa1256f",
-      "c895ad9f5b5be00264ab5f1c0a958dfc8480818d"
+      "c895ad9f5b5be00264ab5f1c0a958dfc8480818d",
+      "a3f211f8aa6a9aae2fc5f03e0028600fd8c1991c",
+      "59f8e7868bef67737d17439d6838bbd296ead4ef"
     ],
     "number": 8895491,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[CUJ] Add Edit PDF Browser Emitter and Custom Event IDs"
+    "subject": "[CUJ] Add Edit PDF Controller and Custom Event IDs"
   },
   "chromium%2Fsrc~8895867": {
     "comment_ids": [],
