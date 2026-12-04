@@ -1180,5 +1180,18 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "Remove 11 DanglingUntriaged annotations in chrome/browser/ui/views/tabs"
+  },
+  "chromium%2Fsrc~8905561": {
+    "comment_ids": [],
+    "message_ids": [
+      "34ffcbe51b401181cb9b548241346adeb3b2ba2d",
+      "19ef19c71d03fafa6898c3dad67655ea22f34df8",
+      "ceb42f733f8fef9eddfe9ec78a134cbce33b6cf7",
+      "af91fcf4593a5baf3e03e9cd236937fcce4b1c0c"
+    ],
+    "number": 8905561,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Focus] Guard Focused Tab Group Restore to Whole-Window Restores"
   }
 }
