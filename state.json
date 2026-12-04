@@ -1037,11 +1037,16 @@
       "fcd01e1b81ade2b931c3cb3a54039e2fa6ed20f6",
       "4982aa4c2f60560299e912acf666c165faba63e6",
       "dd9d067b06a06b0ad2974876b3fc0c00d43c945c",
-      "5643fb742586b079b181a00575917f559084fe78"
+      "5643fb742586b079b181a00575917f559084fe78",
+      "e2ba41b9d1666a1689c6aef842b4c458adb7fb6f",
+      "ce87130f3ed2a091c95bc83c617521cfb3c0fdff",
+      "d3ba310fe53e2e0fa711229a41b3302a687ecadd"
     ],
     "number": 8893346,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "4154277": 1
+    },
     "subject": "Remove 20 DanglingUntriaged annotations in chrome/browser/ui/views/tabs"
   },
   "chromium%2Fsrc~8895491": {
