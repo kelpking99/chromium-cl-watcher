@@ -870,11 +870,16 @@
       "e320d5bd6e5a4bfe18426304ec259292e63956b7",
       "a5b9697c99f7a8a8cd5d51c3006dcdb1bfecce51",
       "b5112d00035f28f904c4a9d39c9e1bd25082edd2",
-      "cda368afd3ec88387ea8e7ef1aa3ca1beee1cd1e"
+      "cda368afd3ec88387ea8e7ef1aa3ca1beee1cd1e",
+      "2679744b26e41dcdbc6bf68e03ba793da42a9f9f",
+      "7afedffd524f20cfe63e54d01b279aa1ae262b25",
+      "f4dca746ae151af2a1a66cbf0a813c0a432c7c10"
     ],
     "number": 8882669,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1524878": 1
+    },
     "subject": "[CUJ] Wire Print Preview Completion to Edit PDF Controller"
   },
   "chromium%2Fsrc~8883902": {
