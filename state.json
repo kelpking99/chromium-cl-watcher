@@ -1200,12 +1200,17 @@
       "025d6b7d07e06cbeb9448acefaef299a24eaf0ca",
       "afd76f74924e4978e57fca6d7d72e527a9a3bd11",
       "202eb4f4879500b6674b3f1550bd0424e29621b6",
-      "9147c8dd58328d9fdce51908006e30b15e1baf17"
+      "9147c8dd58328d9fdce51908006e30b15e1baf17",
+      "072387f2c1f213e3bdb2d9a1646e29678031c29c",
+      "907a19e79b20b749a66a040dc11ff66939e8122f",
+      "c8b6e041b2d88c08aa0ebe4192807853903f839e",
+      "9e101f72f7f3b6cd41316c519d842b6bef06aeba",
+      "c0f394167cb77a0583343f6a4f7d19257411a09f"
     ],
     "number": 8902024,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "Remove 11 DanglingUntriaged annotations in chrome/browser/ui/views/tabs"
+    "subject": "Remove 4 DanglingUntriaged annotations in leaf tab strip helpers"
   },
   "chromium%2Fsrc~8904405": {
     "comment_ids": [],
@@ -1257,5 +1262,35 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[CUJ] Add pdfViewerPrivate.reportEditPdfCujEvent API"
+  },
+  "chromium%2Fsrc~8911453": {
+    "comment_ids": [],
+    "message_ids": [
+      "7091b6bf2f6b8198de80223ed15f7f134f562241",
+      "8af1a028fced9cce5d2ac944bc77ae1a548fce05",
+      "b602b27343def94f6c81f648fe8d326c2b195d87",
+      "cfdcec25835609741d151cf31a1e3780882bf0aa",
+      "19ce98af6c9426e296268ee223b3a89a45a5228e",
+      "41d3edb9ba011cadde68a5ea0f1fde1048f9c07c"
+    ],
+    "number": 8911453,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Remove 2 DanglingUntriaged annotations in tab animation delegates"
+  },
+  "chromium%2Fsrc~8913666": {
+    "comment_ids": [],
+    "message_ids": [
+      "0dbac39f2307b7d5aa4c4db7dc70477bda7c67ef",
+      "19092f68b49ce23951833ed47c310241d03a782d",
+      "74876207e976f531a5825ba54ec57582e0dca0e5",
+      "f77bc696fb980475210d49274fc217b5e543dc95",
+      "6833a52c11ccfa0f8a871ec9cfa78ff568d8bafa",
+      "12b81679e2208852117510097d083ece4dd8a164"
+    ],
+    "number": 8913666,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Remove 5 DanglingUntriaged annotations in TabStrip/TabContainer teardown"
   }
 }
