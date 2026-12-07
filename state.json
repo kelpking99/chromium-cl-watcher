@@ -1213,11 +1213,14 @@
       "cc82f00baf0aaefb262c59e2498affcdf27ccdb9",
       "ad72e416f7ac440e0f8b9575d967af8c7d5994c3",
       "f75f84f4b783a04b8d1d890855d9d95fec11d6ea",
-      "89b610ea470e04e484c5460807124b07a954e2cb"
+      "89b610ea470e04e484c5460807124b07a954e2cb",
+      "ecbefb8283d968c18eb12ffb75908030373ab5ba"
     ],
     "number": 8902024,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1324368": 1
+    },
     "subject": "Remove 4 DanglingUntriaged annotations in leaf tab strip helpers"
   },
   "chromium%2Fsrc~8904405": {
@@ -1281,7 +1284,9 @@
       "19ce98af6c9426e296268ee223b3a89a45a5228e",
       "41d3edb9ba011cadde68a5ea0f1fde1048f9c07c",
       "7a5b0d0228731eed97a27868039d915069e2ed15",
-      "eead8f04dc7138d4ba536a6dbba53622f7ceedfd"
+      "eead8f04dc7138d4ba536a6dbba53622f7ceedfd",
+      "6b988dc43427cbaa6853432bef048de6e9b2894f",
+      "27dbefd91557d42e2c5c1da76b47c07d7d54f515"
     ],
     "number": 8911453,
     "plus_ones": [],
@@ -1304,5 +1309,20 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "Remove 5 DanglingUntriaged annotations in TabStrip/TabContainer teardown"
+  },
+  "chromium%2Fsrc~8915391": {
+    "comment_ids": [],
+    "message_ids": [
+      "f187227af18b182a13a7bc6d97d649d307af202f",
+      "bedef59533e7b1152a529b7878e7c6513a5a4324",
+      "7058483900d9affa28202e5af61a4ea1d0b92ba0",
+      "c558a88ad2072795e087075ac227206c82b816f3",
+      "ad91c734d548d6f011aa6173e0b24471c1be6a37",
+      "64a001f083924edc2648bee4ef1b2ecbc99dff10"
+    ],
+    "number": 8915391,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Focus] Keep Tab WebContents and NTP Theme Unchanged in Focus Mode"
   }
 }
