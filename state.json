@@ -1377,11 +1377,12 @@
       "34d406f6a6c30149fbf7e7aa39ffe5ea8d90ca13",
       "a3d4d5899cb441f8b2d84e83d02bd3988faef2d4",
       "146b0c4aeb3930c6ca17611b1730721e09b4095e",
-      "0621b271a090a905d8c990eb07a784298bd52fa0"
+      "0621b271a090a905d8c990eb07a784298bd52fa0",
+      "11858b56bb851f0058b7242a9f337b7e1a717229"
     ],
     "number": 8934547,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[Unified Tabstrip] Use ReleaseMouse() in Tab Drag Tests on Non-Windows"
+    "subject": "[Unified Tabstrip] Use ReleaseMouse() in Group Header Drag Test"
   }
 }
