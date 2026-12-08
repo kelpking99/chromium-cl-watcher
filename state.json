@@ -1319,11 +1319,16 @@
       "04df9f664dfc25bb6865d89c783ecd78f933efb9",
       "613f667ec3cfb6e195f17a10bf7d30b5e1d065d1",
       "da68f5844a5923e27fa5c42a1a72d9512974ead4",
-      "275504425f494a6356376a81d3ea4b8c175f6b2f"
+      "275504425f494a6356376a81d3ea4b8c175f6b2f",
+      "4f73c1d99b2cfbcf991af0fd59a47dcc26128680",
+      "38bcc9f83473c024f7b5c7b1e86716376ef6eae7",
+      "5fc6ff5e555f76340942916ff54bbfeed8ab9dbe"
     ],
     "number": 8906708,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1357878": 1
+    },
     "subject": "[CUJ] Add pdfViewerPrivate.reportEditPdfCujEvent API"
   },
   "chromium%2Fsrc~8911453": {
@@ -1381,7 +1386,11 @@
       "b37a88d0ca7faa3b88df3c38070931efcee28431",
       "1497a61804f941f4164995ed13ebdad857a3c18f",
       "0607c007659d81e4b86e16c10fe2ee54947d2136",
-      "3c3e22e31c41bad355c5af691806bcd60d5f95a2"
+      "3c3e22e31c41bad355c5af691806bcd60d5f95a2",
+      "e2474b8444bcdfd3482f3e06e7fffb3924e885c1",
+      "fc6adbca7161d4a1d5206f324527331108b9835a",
+      "fc32f9c49eee14b7be842788f48f1b36f122f6d4",
+      "48b2e4801529885c83db02b5d0ecbd23ba6626d4"
     ],
     "number": 8915391,
     "plus_ones": [],
