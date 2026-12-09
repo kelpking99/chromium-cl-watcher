@@ -1176,11 +1176,16 @@
       "126e254664c32bcdff723e5be60fe967bc765452",
       "c8e0e8aa02b9998ba669fc4d6a4ce1ee87b45553",
       "d9ba4965fa5a2d3769ab62746da648762c0ca535",
-      "ece9930202c5604f1a710bc38214473777bf4471"
+      "ece9930202c5604f1a710bc38214473777bf4471",
+      "3de54d2eac15f31f6f0a03c8b54ccd64c0dfedb9",
+      "f03cb391bf379228052de0feeb754bff02012f0d",
+      "3b40349c7f085588e17479c71ef40f5a74d8fe69"
     ],
     "number": 8900792,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1524878": 1
+    },
     "subject": "[CUJ] Register EditPdfJourney, UMA Histograms, and HaTS Survey"
   },
   "chromium%2Fsrc~8901021": {
@@ -1269,7 +1274,9 @@
       "79f56f4fbe8f2427f17cbb8082850ffdccd67cbb",
       "4ee3fbc34c4da1c9af02831fe97aadd03709adb2",
       "2f209acbf4016e647f13c0e8d31e356eb83e83fe",
-      "5bf2a296b12a69b1d32a783db09f956aa2ce9c6f"
+      "5bf2a296b12a69b1d32a783db09f956aa2ce9c6f",
+      "585bdb2d2d74cbff4ab45c35bedc68a7a19f9a7e",
+      "baf8232c60a499db6e6140063916e6a59f750695"
     ],
     "number": 8904405,
     "plus_ones": [],
@@ -1364,7 +1371,16 @@
       "a8c16222143799f0ab1f141e1e30ee1fb7984a68",
       "67566d5b11d6545b3d1221c77ce28bfcd87e963c",
       "e0eded9c95a6ba67c34be5dcb3306014915b50a0",
-      "78a080bfefc585ea4e3d21fae013f717a6a38b39"
+      "78a080bfefc585ea4e3d21fae013f717a6a38b39",
+      "74a19d8e8097d07c544cdf2f1a88d49f2cf09ec6",
+      "ca89105cf5aeb599dc5e8a8621f68f8f7af391d6",
+      "28804939e4bd2078fd7b42c1d30f231de8f8996d",
+      "c6c41cfae5aff6c6aabe0225af38d61e25299dd1",
+      "9b8b6ad3458611fdfe1d8ad3baec1eeea6520bdb",
+      "981dc793703a7164cb665f9fa7bb110893db5165",
+      "cc0960574f1188a6ce1cdfde70b8ad697a7b71fb",
+      "aecdaabe709cfa6b7f3d18a0f2b2f13287428827",
+      "702b3fe1ccec727671c897a5d2df6fdc3cade08e"
     ],
     "number": 8911453,
     "plus_ones": [],
@@ -1416,7 +1432,10 @@
       "fbda7041c71058c6114c108c7fe50144c6faea39",
       "b32e432e714fda1afaecede5a28054182da90d5e",
       "e6184f2f9770514cf0945daaea95de1dbdc341db",
-      "51724f57d8934dfb708f464a04dd0529bd5dcd6c"
+      "51724f57d8934dfb708f464a04dd0529bd5dcd6c",
+      "5402873b4212b5741e804819c5d1cb5c68fcd408",
+      "b427659841a15f2566120d79f321e36c39638b60",
+      "38d0703b4319a76ee491d4870a7472ecaf38c3bc"
     ],
     "number": 8915391,
     "plus_ones": [],
