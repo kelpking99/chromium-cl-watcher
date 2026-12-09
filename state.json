@@ -1325,11 +1325,13 @@
       "5fc6ff5e555f76340942916ff54bbfeed8ab9dbe",
       "cc3c9f742de72cd0cd92843bd47a60d89eeb879d",
       "24a89f18f07c3597554e73f152521fcdd6755efa",
-      "e066fc93d663f8d0199c303da59b8f3d3f10a304"
+      "e066fc93d663f8d0199c303da59b8f3d3f10a304",
+      "05052fef363314a6b2bca70aac14c8b46755efe8"
     ],
     "number": 8906708,
     "plus_ones": [],
     "review_votes": {
+      "1306693": 1,
       "1357878": 1
     },
     "subject": "[CUJ] Add pdfViewerPrivate.reportEditPdfCujEvent API"
