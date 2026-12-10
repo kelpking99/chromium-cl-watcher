@@ -1666,7 +1666,10 @@
       "d0236bce408ec017a436b709115083d301b33a83",
       "3c78c3d611f8d8b2576e4f37ac5b6bdc97e8f430",
       "40661c4cf804e0c1985df3e5a629c05061e83eee",
-      "ec267e4027088188f7070f72ff12f45b830aa3cc"
+      "ec267e4027088188f7070f72ff12f45b830aa3cc",
+      "a1bf0a4bb7ab4d906562c45da6a2f5cf1cc33147",
+      "25c0bd8a6acc2a7ef5f1191745c4f7ec95170754",
+      "566558f02b6c2fe15a5dbb1de39b0899ee02e26d"
     ],
     "number": 8953389,
     "plus_ones": [],
@@ -1710,11 +1713,16 @@
       "3f2f8eb3526d08c94f925706702697483b3fc6e1",
       "3c5a2a461cede3da99e070c66a9e414859271ddd",
       "0d71ee0113ed4dfbfb5808f1b05d29fa51d260f1",
-      "84efacfc1fff33a5309a7b961a377956a7a089e2"
+      "84efacfc1fff33a5309a7b961a377956a7a089e2",
+      "b8d05d2794f2a6f04fa04a655f53a7dd1c3dbb8a",
+      "992b699be38cc886d2c327091ab8a0293cc9936a"
     ],
     "number": 8954700,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1118209": 1,
+      "1529232": 1
+    },
     "subject": "Revert \"Forbid WebContents destruction during dialog cancel and Mac BuildMenu\""
   },
   "chromium%2Fsrc~8956286": {
