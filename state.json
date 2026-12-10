@@ -1620,11 +1620,15 @@
       "0736c1ac0ebeebc029be7aeef6adeb4eb09ad807",
       "7ba556fb4f96226cc31975a55584eaf12bfc0fd3",
       "af002beefb6107be49809ff58627dc38f75e3a1b",
-      "b1b1c892b2d701ff60aed5751f7d379f02f84c5b"
+      "b1b1c892b2d701ff60aed5751f7d379f02f84c5b",
+      "62f10f0d0b7ab27cdca5cde8944dba69953d9153",
+      "04e1a94b371d7c6e8d65414799bfde213f23ff7f"
     ],
     "number": 8949494,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1577642": 1
+    },
     "subject": "[Gardener] Disable ChromeDriverSiteIsolation test on Win headless shell"
   },
   "chromium%2Fsrc~8949877": {
