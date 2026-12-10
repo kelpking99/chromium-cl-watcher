@@ -1462,12 +1462,14 @@
       "7f61de6d585dd5e51397a7280d47bc6950e72b5e",
       "66356677d82f48f88c49b6bbe1cd7e3e253ac8aa",
       "f994f93a62ff52b8b401f8be1040e5e5cf10d8e5",
-      "fc8b6907e33d510b66352ee2a14c1ab84b4c5ad7"
+      "fc8b6907e33d510b66352ee2a14c1ab84b4c5ad7",
+      "f90f450fd15bce5aace53a0da0eea47d2c5650b3"
     ],
     "number": 8915391,
     "plus_ones": [],
     "review_votes": {
-      "1510672": 1
+      "1510672": 1,
+      "1552277": 1
     },
     "subject": "[Focus] Keep Tab WebContents and NTP Theme Unchanged in Focus Mode"
   },
@@ -1551,11 +1553,15 @@
       "f2ca6fbd6bbbe7b19b71edef6510a0068024ff99",
       "23aa96ada94e0aa7916d5c98b64cd2f1cc767341",
       "7e736859180f6d7ba80a4160f70044a75a81c114",
-      "7e40ba1f20f48e9ed56bc18fd470676cc29be1ac"
+      "7e40ba1f20f48e9ed56bc18fd470676cc29be1ac",
+      "713451be1e8488cf46ec3d9ddc06d731b3cd6b93",
+      "6f130a219ed20e3da68a82f1d8237f2cd42ba88e"
     ],
     "number": 8946626,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "4985030": 1
+    },
     "subject": "[Gardener] Disable FindBarFocusRestoreOnTabSwitch on Linux MSan"
   },
   "chromium%2Fsrc~8948760": {
@@ -1564,11 +1570,15 @@
       "df4c627dc880af0bbce145cc7fac833d9f29e5a6",
       "82df8199c9658ca55f5a431cf876293795abf287",
       "9e6f290d3a866fa47f82315714346dae85b975d7",
-      "2548c9a54e38a04aed1077d6ceb247bf7236c5f7"
+      "2548c9a54e38a04aed1077d6ceb247bf7236c5f7",
+      "b358b9b7430ca2b397fc0d138046c89f1b703d2c",
+      "ba0244ad66170a6081c4061d5e8312c97248b6fc"
     ],
     "number": 8948760,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "4258210": 1
+    },
     "subject": "[Gardener] Disable TabAndMouseFocusNavigation on Linux"
   },
   "chromium%2Fsrc~8949877": {
