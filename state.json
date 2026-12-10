@@ -1287,7 +1287,11 @@
       "76bbc88807faf90ac1bd98956b0ce9710ceb16a0",
       "5c73374b74ad9c796350287933da0efc443339d5",
       "20206eb9fb54b5563068c0f097f142b8bcae8135",
-      "4b08a29b4283f73d85cb5d8a3c4a09d95bb93583"
+      "4b08a29b4283f73d85cb5d8a3c4a09d95bb93583",
+      "ad96cd71c1e83ec8eb5f3b3b08395ff218971162",
+      "5bfee52eebb3cd8a6b1dfb0164d55e8999d02869",
+      "a49a568da90dc9b8ca377b55de199e8e1ea8e16f",
+      "bb427fd2774b24755d619838b081f176a6d64cdc"
     ],
     "number": 8904405,
     "plus_ones": [],
@@ -1427,11 +1431,16 @@
       "0fe80673a93ac8623ad0af84b448e5fb2f98ad34",
       "4625b6ddb67ac3ee589b35270e64f97f74d44df9",
       "bfa289ee84fbb9eb4a9152494a2d5cdb0983fb87",
-      "8042ab3179ed57d37f5510844f6cb23987e51936"
+      "8042ab3179ed57d37f5510844f6cb23987e51936",
+      "3aad876027a60df7b41ea7e265ff5189dbb857f8",
+      "1901708008d3963b424cd50a2433a7206bdf5f90",
+      "3548fe5c81b79a70f015a05625788155f304fc2e"
     ],
     "number": 8913666,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1549274": 1
+    },
     "subject": "Remove 5 DanglingUntriaged annotations in TabStrip/TabContainer teardown"
   },
   "chromium%2Fsrc~8915391": {
