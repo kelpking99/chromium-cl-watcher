@@ -1471,7 +1471,9 @@
       "c629582a5d28e3278f96e7edb6fc0e24abde3677",
       "a7ed50dce38c9a4a608d4ec91854d47c924a62a9",
       "8a7cfc598bd9e9659dd9e05ec6447b319f07c3fa",
-      "e455656a003c3a2a43a188a1d4c81dba300efc64"
+      "e455656a003c3a2a43a188a1d4c81dba300efc64",
+      "223db7f732cf56735679e3d366134509238ce941",
+      "c3dff5291de081e74971a318ac4737c18bdea822"
     ],
     "number": 8915391,
     "plus_ones": [],
@@ -1633,6 +1635,19 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[Gardener] Suppress flaky webp-no-color-profile-lossy.html on Linux/Mac"
+  },
+  "chromium%2Fsrc~8953389": {
+    "comment_ids": [],
+    "message_ids": [
+      "74de11c228b455629c0a79cbd3b186c970a767c7",
+      "47163f6a15ef5c3ef0314516db2a81983afe54a0",
+      "2078836c27e9868a2ab803500743fb964349bbd5",
+      "84493f2b9bf552b83a097f593a5e13373a60878d"
+    ],
+    "number": 8953389,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[CUJ] Fix UAF After Disabling NTP Extension in Customize Chrome"
   },
   "chromium%2Fsrc~8954481": {
     "comment_ids": [],
