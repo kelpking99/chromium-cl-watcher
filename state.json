@@ -1643,5 +1643,19 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[Gardener] Update TestExpectations for select and Blob WPTs"
+  },
+  "chromium%2Fsrc~8956286": {
+    "comment_ids": [],
+    "message_ids": [
+      "ec7b18019075827431f47d8403fb37712cae1bf3",
+      "0ff1d1fc61a6f063c58c9161030e693766acb649",
+      "1668e32619c20185f1ba57ec29270f7989d0c33a",
+      "9913270754cea20c401827bd6802b96e0c8d88d3",
+      "aad0919bd83e0b015b706aac7f55d5b9eae055c8"
+    ],
+    "number": 8956286,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Revert \"[iOS, Duo] Tab grid layout for the vertical bar\""
   }
 }
