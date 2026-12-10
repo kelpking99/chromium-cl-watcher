@@ -1449,11 +1449,14 @@
       "b427659841a15f2566120d79f321e36c39638b60",
       "38d0703b4319a76ee491d4870a7472ecaf38c3bc",
       "b97482fd6ff4335f5169717a6f8ee80d452a35cd",
-      "431eca1b5338f7af7c8d8ac407199decf23e0060"
+      "431eca1b5338f7af7c8d8ac407199decf23e0060",
+      "f91895e88f3e46d493274734d8352a1575acfa32"
     ],
     "number": 8915391,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Focus] Keep Tab WebContents and NTP Theme Unchanged in Focus Mode"
   },
   "chromium%2Fsrc~8921725": {
