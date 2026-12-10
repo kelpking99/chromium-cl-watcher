@@ -1675,11 +1675,14 @@
       "ec267e4027088188f7070f72ff12f45b830aa3cc",
       "a1bf0a4bb7ab4d906562c45da6a2f5cf1cc33147",
       "25c0bd8a6acc2a7ef5f1191745c4f7ec95170754",
-      "566558f02b6c2fe15a5dbb1de39b0899ee02e26d"
+      "566558f02b6c2fe15a5dbb1de39b0899ee02e26d",
+      "337bf7a1be9f5e71869a3a99bef2e1f506eaf33f"
     ],
     "number": 8953389,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1524878": 1
+    },
     "subject": "[CUJ] Fix UAF After Disabling NTP Extension in Customize Chrome"
   },
   "chromium%2Fsrc~8954481": {
