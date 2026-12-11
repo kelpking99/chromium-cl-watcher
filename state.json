@@ -1319,7 +1319,9 @@
       "7ea8f4e847796c6bb41d947305d286717312bc21",
       "7487d3e6f263dd67602ea0f23c61555f714d7445",
       "b30bffa135529b9819e302df3bbc268b94bda1bf",
-      "023b2eab481ff9d663a93fd0135c13057bce3aa5"
+      "023b2eab481ff9d663a93fd0135c13057bce3aa5",
+      "938364d38913fc100153777f65efdf76fb24f6a9",
+      "0ce6208c58e4e9b300eb9938b366c1b4560f7501"
     ],
     "number": 8904405,
     "plus_ones": [],
@@ -1924,13 +1926,16 @@
       "d32fa53060d5579a156276e4aae69b1ec3551739",
       "326bd2c18c845d62b3e9698437afbc93597b4f21",
       "5fe619dfcd1cb0a6c36d14b7c4e515ff6e78886f",
-      "97f044ea9bf8cadb274590c2824bd3b6ecac077e"
+      "97f044ea9bf8cadb274590c2824bd3b6ecac077e",
+      "1b8b17710dc8b19a4619c47c789b5ff59f88b200",
+      "8638337e43a1e88b1bc54dc4026e7e37097f7f51",
+      "5fc5c1eb3e90854a5ba8f4c8ae63c4a945465293"
     ],
     "number": 8963375,
     "plus_ones": [],
     "review_votes": {
       "1510672": 1
     },
-    "subject": "[Agents] Expose TabEnergyState in TabData and TabDataObserver"
+    "subject": "[Agents] Expose AgentActivityState in TabData and TabDataObserver"
   }
 }
