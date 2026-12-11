@@ -1781,12 +1781,19 @@
       "e0fe2e0ffae0d83f252ac17688664da4ae178299",
       "d88d1227204da72160c12a31289ab000a213db31",
       "048150f933f98d409e88711c217a6938077da897",
-      "ef9e6a815236c342bba4ea26e9faa00b091f9e80"
+      "ef9e6a815236c342bba4ea26e9faa00b091f9e80",
+      "3bd7e2f1cb14557a32a0f1726d4bdc6fa48ce891",
+      "2018b4baf3e77d7d5026dfd97c0712034e9a76d4",
+      "528cb9a6a085c0c0046531f100908bb182751ef7",
+      "6c07d252b3402a929723a6ca3f8fe58ffe4e9afc",
+      "345f51a613ff5aa0f224f30e51520b68cb7c2910",
+      "17b45329b2f0a62b42657fce4c70cee0cad03249"
     ],
     "number": 8958152,
     "plus_ones": [],
     "review_votes": {
-      "1115906": 1
+      "1115906": 1,
+      "1510672": 1
     },
     "subject": "[Agents] Track Per-Tab Activity States in AgentService"
   },
@@ -1865,7 +1872,12 @@
       "369e920f5ff226afff5872422f1cf8a8a7f7fd1a",
       "0e6084fa62834c5d19600323ee5d38d00ef0da00",
       "dc2ba7000349ffa69d438a3c8ad742f81b47f075",
-      "096492da5270066cb92bd5a41d1dbc6788b669e4"
+      "096492da5270066cb92bd5a41d1dbc6788b669e4",
+      "cd359f34d5fca0532c774a722c2d85e8403b6337",
+      "406232eb39553e010322a246751544561ab3de95",
+      "85c69d87b2f4cd2897a1378cb85badef51fe471d",
+      "8bae854d287e230b1a7f4268e0864141119e2cad",
+      "a2888cf87973aba2b13c090778066a140d6a9922"
     ],
     "number": 8961675,
     "plus_ones": [],
