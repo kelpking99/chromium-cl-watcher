@@ -1780,11 +1780,14 @@
       "4a8e9f5add75e71af2f8ba8986b031774bd3924f",
       "e0fe2e0ffae0d83f252ac17688664da4ae178299",
       "d88d1227204da72160c12a31289ab000a213db31",
-      "048150f933f98d409e88711c217a6938077da897"
+      "048150f933f98d409e88711c217a6938077da897",
+      "ef9e6a815236c342bba4ea26e9faa00b091f9e80"
     ],
     "number": 8958152,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1115906": 1
+    },
     "subject": "[Agents] Track Per-Tab Activity States in AgentService"
   },
   "chromium%2Fsrc~8958251": {
