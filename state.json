@@ -1772,6 +1772,17 @@
     "review_votes": {},
     "subject": "Revert \"[iOS, Duo] Tab grid layout for the vertical bar\""
   },
+  "chromium%2Fsrc~8958152": {
+    "comment_ids": [],
+    "message_ids": [
+      "dc9bb11143a61ca99e8a438ddbabf6f7835f80c4",
+      "62767437cc772eb17a597bf92ed0cfc07d829b00"
+    ],
+    "number": 8958152,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Track Per-Tab Activity States in AgentService"
+  },
   "chromium%2Fsrc~8958251": {
     "comment_ids": [],
     "message_ids": [
@@ -1840,5 +1851,15 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "Remove 40 DanglingUntriaged annotations in frame test fixtures"
+  },
+  "chromium%2Fsrc~8961675": {
+    "comment_ids": [],
+    "message_ids": [
+      "369e920f5ff226afff5872422f1cf8a8a7f7fd1a"
+    ],
+    "number": 8961675,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add chrome.agent.setTabStates() Extension API"
   }
 }
