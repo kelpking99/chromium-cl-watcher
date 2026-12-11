@@ -1196,12 +1196,15 @@
       "5ef6bd5f77c5df037b19b1fecd0286400772aaff",
       "9a8a751805eae947821393cfc10acd77c59c5f78",
       "0c7b54efbe901287295d5173fc7e419bbfbf60b8",
-      "d3e39580256e38a8d31684e187b484e6d9fbb00e"
+      "d3e39580256e38a8d31684e187b484e6d9fbb00e",
+      "a88ef2002860031075f6de4219b7c81f4495b790",
+      "7d2057a6acb9f10d11a835098a333f841642ab6c",
+      "ccd98bb7fb32596ccf35ed74457d9c8587d1af22"
     ],
     "number": 8901021,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "Remove 21 DanglingUntriaged annotations in chrome/browser/ui/views/frame"
+    "subject": "Remove 12 DanglingUntriaged annotations for ContentsContainerView"
   },
   "chromium%2Fsrc~8902024": {
     "comment_ids": [],
@@ -1765,6 +1768,19 @@
     "review_votes": {},
     "subject": "Revert \"[iOS, Duo] Tab grid layout for the vertical bar\""
   },
+  "chromium%2Fsrc~8958251": {
+    "comment_ids": [],
+    "message_ids": [
+      "0aa337f2170a2d492f47eee825f1051d4504511a",
+      "236d52a9db79c1bc650d9217bd311195c0c56146",
+      "3983301f2b552b58055c0df14418f2975777c153",
+      "99f12b028fd2a2d668d1a8a69eeec00438eb9a93"
+    ],
+    "number": 8958251,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Remove 4 DanglingUntriaged annotations in frame view teardown"
+  },
   "chromium%2Fsrc~8958348": {
     "comment_ids": [],
     "message_ids": [
@@ -1804,5 +1820,17 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "Revert \"[base] Invalidate pending active_event slots in MessagePumpEpoll\""
+  },
+  "chromium%2Fsrc~8960508": {
+    "comment_ids": [],
+    "message_ids": [
+      "d95cccf5ba9d87f53581439411fe8528b069b96d",
+      "01a5ab5df7392d3862cea90f58a27486e7740a69",
+      "642344f8bb6cfa65a7ceea6137d1ec95f442aa18"
+    ],
+    "number": 8960508,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Remove 40 DanglingUntriaged annotations in frame test fixtures"
   }
 }
