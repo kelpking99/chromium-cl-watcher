@@ -1321,11 +1321,17 @@
       "b30bffa135529b9819e302df3bbc268b94bda1bf",
       "023b2eab481ff9d663a93fd0135c13057bce3aa5",
       "938364d38913fc100153777f65efdf76fb24f6a9",
-      "0ce6208c58e4e9b300eb9938b366c1b4560f7501"
+      "0ce6208c58e4e9b300eb9938b366c1b4560f7501",
+      "b15a7e7dc085dd2ff17ed2e1a75f310d04283443",
+      "e44f6e692b1439854e32f4d6d5f6ba8948eab957",
+      "f06f671446d3e6772149412b5c424a1115aeb056",
+      "227f1dc6be18fc312ffc0ebd6c5abfe38f0522d3"
     ],
     "number": 8904405,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1545543": 1
+    },
     "subject": "[CUJ] Wire PDF Viewer Ink2 Toolbar Events to Edit PDF Controller"
   },
   "chromium%2Fsrc~8905561": {
@@ -1929,11 +1935,15 @@
       "97f044ea9bf8cadb274590c2824bd3b6ecac077e",
       "1b8b17710dc8b19a4619c47c789b5ff59f88b200",
       "8638337e43a1e88b1bc54dc4026e7e37097f7f51",
-      "5fc5c1eb3e90854a5ba8f4c8ae63c4a945465293"
+      "5fc5c1eb3e90854a5ba8f4c8ae63c4a945465293",
+      "f1e7999f8b53904e73b812d9d3d37658b4c642ef",
+      "2592dc11e797e7dd5a50497cc5a72b5c2fb4f84a",
+      "17695b79a5767c69b022a6d1d313410a5e7670d7"
     ],
     "number": 8963375,
     "plus_ones": [],
     "review_votes": {
+      "1115906": 1,
       "1510672": 1
     },
     "subject": "[Agents] Expose AgentActivityState in TabData and TabDataObserver"
