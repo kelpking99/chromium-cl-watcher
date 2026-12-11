@@ -1309,7 +1309,8 @@
       "e112f8baab15b20feeba489b9f984bcb5f083291",
       "e53c15374d062a88a77cb2e7843081d2677a223e",
       "b3fe4543aafbf67fe8f1660971958a09d63c8f21",
-      "0fe2246265119830b14a414b902d778429a9d75c"
+      "0fe2246265119830b14a414b902d778429a9d75c",
+      "db004eae507f8b38f335e86cd2339e46d199bf89"
     ],
     "number": 8904405,
     "plus_ones": [],
@@ -1795,7 +1796,9 @@
       "17b45329b2f0a62b42657fce4c70cee0cad03249",
       "4c1558800290facac314dba1354ea9cb1c1763bb",
       "ea7d5954979fe88c90f5412bf468baee8a284338",
-      "f32ddefbb6f23a7cce0e7cf00972852dc14e930a"
+      "f32ddefbb6f23a7cce0e7cf00972852dc14e930a",
+      "53682962f0bc8b92be17474617afd4a1df61eada",
+      "f69ce3b4373bf87690923573a03704fa58a7a504"
     ],
     "number": 8958152,
     "plus_ones": [],
@@ -1885,11 +1888,14 @@
       "406232eb39553e010322a246751544561ab3de95",
       "85c69d87b2f4cd2897a1378cb85badef51fe471d",
       "8bae854d287e230b1a7f4268e0864141119e2cad",
-      "a2888cf87973aba2b13c090778066a140d6a9922"
+      "a2888cf87973aba2b13c090778066a140d6a9922",
+      "8e85715cc59581cb3dce64503f3d07089c45b1b6"
     ],
     "number": 8961675,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Add chrome.agent.setTabStates() Extension API"
   }
 }
