@@ -1865,6 +1865,17 @@
     "review_votes": {},
     "subject": "Revert \"Roll //third_party/protobuf to v37.0\""
   },
+  "chromium%2Fsrc~8958516": {
+    "comment_ids": [],
+    "message_ids": [
+      "ac98e226b51d8b2bbcd20f8ced2c2bdc63661c83",
+      "7406d666f3f717f71f214d3271e1b189fe511f7f"
+    ],
+    "number": 8958516,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add TabAgentActivityPainter Animation Controller"
+  },
   "chromium%2Fsrc~8959568": {
     "comment_ids": [],
     "message_ids": [
@@ -1897,6 +1908,18 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "Remove 40 DanglingUntriaged annotations in frame test fixtures"
+  },
+  "chromium%2Fsrc~8960523": {
+    "comment_ids": [],
+    "message_ids": [
+      "755ef24648815851f19ed542cc646683e67e0e9b",
+      "ac5a9aacf5b1b046a8782c8ad347a634bf6b0e11",
+      "75dbf140c28b6eddcb7bf3acf2e56a3373b6ef22"
+    ],
+    "number": 8960523,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add SkSL Shader for Tab Agent Activity"
   },
   "chromium%2Fsrc~8961675": {
     "comment_ids": [],
@@ -1947,5 +1970,15 @@
       "1510672": 1
     },
     "subject": "[Agents] Expose AgentActivityState in TabData and TabDataObserver"
+  },
+  "chromium%2Fsrc~8967844": {
+    "comment_ids": [],
+    "message_ids": [
+      "57e58449fc174b1ac5803901ce6123b4856428c0"
+    ],
+    "number": 8967844,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Render Agent Activity Effect in Unified TabView"
   }
 }
