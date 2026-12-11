@@ -1923,11 +1923,14 @@
     "message_ids": [
       "d32fa53060d5579a156276e4aae69b1ec3551739",
       "326bd2c18c845d62b3e9698437afbc93597b4f21",
-      "5fe619dfcd1cb0a6c36d14b7c4e515ff6e78886f"
+      "5fe619dfcd1cb0a6c36d14b7c4e515ff6e78886f",
+      "97f044ea9bf8cadb274590c2824bd3b6ecac077e"
     ],
     "number": 8963375,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Expose TabEnergyState in TabData and TabDataObserver"
   }
 }
