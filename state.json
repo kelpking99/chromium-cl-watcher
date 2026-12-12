@@ -1882,11 +1882,14 @@
       "7406d666f3f717f71f214d3271e1b189fe511f7f",
       "50710e57d739bc964337bf5509a861fa899a6018",
       "c59b342948c11c3439ed7cb0f8cbb68820a4b41a",
-      "be9f903699ff130e757ad7d66b0db336a7dfbbc8"
+      "be9f903699ff130e757ad7d66b0db336a7dfbbc8",
+      "26cfd7ace749ac3dd5a126dabcd7cebbfbd173ef"
     ],
     "number": 8958516,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1115906": 1
+    },
     "subject": "[Agents] Add TabAgentActivityPainter Animation Controller"
   },
   "chromium%2Fsrc~8959568": {
@@ -1929,11 +1932,16 @@
       "ac5a9aacf5b1b046a8782c8ad347a634bf6b0e11",
       "75dbf140c28b6eddcb7bf3acf2e56a3373b6ef22",
       "5ab1c49b52c9c27f70ca9c5ec13686c3968967ee",
-      "a75b56ece1da50f66e9c371738b4d9af514dd8d0"
+      "a75b56ece1da50f66e9c371738b4d9af514dd8d0",
+      "adc6b7059e66337b3453bb7fe911de5a0e9e5b5d",
+      "d07c9da29fd1833c866c264d6e4546ee7619fc9a",
+      "3cacbf31764216e3d2c5c7deeeaec46dcc691521"
     ],
     "number": 8960523,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1115906": 1
+    },
     "subject": "[Agents] Add SkSL Shader for Tab Agent Activity"
   },
   "chromium%2Fsrc~8961675": {
