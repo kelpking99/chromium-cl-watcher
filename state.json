@@ -2042,11 +2042,14 @@
     "message_ids": [
       "abb186d9d3a0d42da78921bf342fab3d090ed420",
       "6531d65c685d94384a21551aa65e6737c4d28b9b",
-      "a0b8fee1b8b71a9838f5742d1703c2f788d5ac76"
+      "a0b8fee1b8b71a9838f5742d1703c2f788d5ac76",
+      "0e83dc7beac2c56844b15467797e8660d85616f5"
     ],
     "number": 8978066,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Guard TabView Agent Activity Updates and Simplify Repaint"
   }
 }
