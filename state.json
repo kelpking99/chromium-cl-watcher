@@ -2036,5 +2036,17 @@
       "1510672": 1
     },
     "subject": "[Agents] Render Agent Activity Effect in Unified TabView"
+  },
+  "chromium%2Fsrc~8978066": {
+    "comment_ids": [],
+    "message_ids": [
+      "abb186d9d3a0d42da78921bf342fab3d090ed420",
+      "6531d65c685d94384a21551aa65e6737c4d28b9b",
+      "a0b8fee1b8b71a9838f5742d1703c2f788d5ac76"
+    ],
+    "number": 8978066,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Guard TabView Agent Activity Updates and Simplify Repaint"
   }
 }
