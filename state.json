@@ -2166,11 +2166,14 @@
       "99c0fe95e146d5021d1828a700714e16fb8283d0",
       "6e0e7d89e1d062c182c5460ea691ff4161c6c765",
       "77afa9aebb82cb65b4917cb5a20e220be60738dc",
-      "5a4da64a4d0d97e9b8a187c61b3dd3d8903920c7"
+      "5a4da64a4d0d97e9b8a187c61b3dd3d8903920c7",
+      "b0fe29c3febff9ae2adce717b63c10526ca56342"
     ],
     "number": 8987363,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Support Configurable Toolbar and Tab Strip Position"
   },
   "chromium%2Fsrc~8987381": {
@@ -2186,7 +2189,9 @@
       "fcd57eca6afe0df4b098988c7fd1e4d919b0f53f",
       "ae7618ed8173493b68e87871585da1f8bf51aab4",
       "8087014c24cde606417bc64498ee6e87501e6359",
-      "0e643d8f49a8a3bde17a2e1029259c4220d4b71e"
+      "0e643d8f49a8a3bde17a2e1029259c4220d4b71e",
+      "7bcc55a97c236fb224e9362beea02e94836ade20",
+      "486a6e4519c516b6a8e98d1c0ec946f5b7c98b32"
     ],
     "number": 8987381,
     "plus_ones": [],
