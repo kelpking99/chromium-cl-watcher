@@ -1214,11 +1214,14 @@
       "ff2e97a1ad6bcd04def336ee411c09ef9209759e",
       "3aba4c3a3e2fbd413dc9350ff0cf38b753fd9c83",
       "cb8de3e4b72f27238edb3095b44a309a850ad724",
-      "3595bd5c5d0dbf25f272191963fd6755ad77979e"
+      "3595bd5c5d0dbf25f272191963fd6755ad77979e",
+      "e44a7ee9639f90a3e8b6ee4dc892424e2af5c5a4"
     ],
     "number": 8901021,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1213279": 1
+    },
     "subject": "Remove 12 DanglingUntriaged annotations for ContentsContainerView"
   },
   "chromium%2Fsrc~8902024": {
