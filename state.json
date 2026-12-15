@@ -2115,11 +2115,14 @@
       "57c10a396cc4b918032dafc6b335b3fe8959f96e",
       "d4f66a67e22694dc208b1cd7a3561adeb08df17b",
       "b2c18f82f1a590ccc0cc63110fa2cb75fb6b9a3a",
-      "13b580a477dc013e30c8848948177ccfbf8845ec"
+      "13b580a477dc013e30c8848948177ccfbf8845ec",
+      "a40609e367c98e94efd908e36b275ae6175b7055"
     ],
     "number": 8986087,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Add Agents Settings to Customize Toolbar Mojo and Handler"
   },
   "chromium%2Fsrc~8986654": {
@@ -2142,7 +2145,10 @@
       "4277f38a7b85bf1115e399669bfc8c63ca041492",
       "c9f047a73fb6606ac4cd7df11133ec39690a68fa",
       "fca6c2b354529712eccc48ae65581408ad241631",
-      "d8df7c326ecd44a56f8a9c769a36ab829b8863d7"
+      "d8df7c326ecd44a56f8a9c769a36ab829b8863d7",
+      "766c12c3447974cda99a584e63ae00d04117f4bf",
+      "6100442482d38a08ba814679c2fe528db08c3fdc",
+      "fb65cd6eb1c9cc845ef9b839bd8ac7afc291f441"
     ],
     "number": 8986654,
     "plus_ones": [],
