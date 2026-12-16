@@ -2428,11 +2428,16 @@
       "7457a3e42a09f152eb9ae8f870b4d91320b19904",
       "5e8bf831facdb64304d262541bb8677008248dc3",
       "4bdfdfaa153bada870a581f99cc41ab47f2cdaaa",
-      "1b8c0bb587feb8d8962e98c02fee2b2869a99796"
+      "1b8c0bb587feb8d8962e98c02fee2b2869a99796",
+      "dcd398703a74bf0e4131abd776a6c6dda7ce2518",
+      "3003d1002a5bc26beec833b22d34b2e1278bc811",
+      "acbf9f8470e32c26714574083137c2406221571a"
     ],
     "number": 8997273,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Improve Tab Agent Activity Contrast and Alpha"
   }
 }
