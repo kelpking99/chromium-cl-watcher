@@ -2345,12 +2345,15 @@
       "83421094670142316a4337afda8c116b041ba618",
       "82e6463f3a14b2e2c54ccf14357a1b1263753cc8",
       "b33c10a6b2ea159f9ab6b6433ff07859bdcff903",
-      "9dc69aa6d121a4a5cdc23f2af47e213260241c50"
+      "9dc69aa6d121a4a5cdc23f2af47e213260241c50",
+      "006a3fd92c9da5db53df2c4c2f0e33e19140a12b",
+      "dcae2b30820d353a186ead2ba170419e917f6ae5"
     ],
     "number": 8992763,
     "plus_ones": [],
     "review_votes": {
-      "1510672": 1
+      "1510672": 1,
+      "1527467": 1
     },
     "subject": "[Agents] Extend Agent Tab API and Expose Per-Tab Indicator Info"
   },
