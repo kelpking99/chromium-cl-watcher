@@ -2343,7 +2343,9 @@
       "fcd77c455d1105b355f94fcb5883974f0cf24ff4",
       "656ef4ddaf14d8cd59872add79d3231c098633fa",
       "83421094670142316a4337afda8c116b041ba618",
-      "82e6463f3a14b2e2c54ccf14357a1b1263753cc8"
+      "82e6463f3a14b2e2c54ccf14357a1b1263753cc8",
+      "b33c10a6b2ea159f9ab6b6433ff07859bdcff903",
+      "9dc69aa6d121a4a5cdc23f2af47e213260241c50"
     ],
     "number": 8992763,
     "plus_ones": [],
@@ -2413,5 +2415,15 @@
       "1510672": 1
     },
     "subject": "[Agents] Support Left and Right Side Panel Alignment in Left-Click Pref"
+  },
+  "chromium%2Fsrc~8997273": {
+    "comment_ids": [],
+    "message_ids": [
+      "8d97f97a2ba531b33336340cf6fe90490d200465"
+    ],
+    "number": 8997273,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Improve Tab Agent Activity Contrast and Alpha"
   }
 }
