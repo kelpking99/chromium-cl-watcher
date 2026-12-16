@@ -2393,11 +2393,14 @@
       "91dc4ab75aba3a833509ec6455555a092fce1a04",
       "25466f3deebed510f6cd03ba8c4cb37085588890",
       "2b30a6938f1dec92c564f8c8ab6fd0262ff409f6",
-      "1d798f83edd811ab5666856982f6bea9151490a9"
+      "1d798f83edd811ab5666856982f6bea9151490a9",
+      "6a79b42ad570ae75e01b8002bd2ee26d876c6f99"
     ],
     "number": 8993747,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Plumb Agent Tab Alerts and Render Badge in AlertIndicatorButton"
   },
   "chromium%2Fsrc~8995884": {
@@ -2419,7 +2422,8 @@
   "chromium%2Fsrc~8997273": {
     "comment_ids": [],
     "message_ids": [
-      "8d97f97a2ba531b33336340cf6fe90490d200465"
+      "8d97f97a2ba531b33336340cf6fe90490d200465",
+      "9b1e77096d737b862cec991d9a4fa40a9215a72e"
     ],
     "number": 8997273,
     "plus_ones": [],
