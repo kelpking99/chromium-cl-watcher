@@ -2288,6 +2288,19 @@
     "review_votes": {},
     "subject": "[Agents] Add Agents Section to Customize Chrome Toolbar Side Panel"
   },
+  "chromium%2Fsrc~8992763": {
+    "comment_ids": [],
+    "message_ids": [
+      "a3a0d0d7a96835c5e80094e65315e9ff116e3795",
+      "2a5ad8f8a4a7a452e1ad9fc429bd676c8e2ecf68",
+      "eefc1f730a8844cc7f3cbabd7a7b67a42e65c038",
+      "3bb1da97b50cb82c33d7a46bc5b2d121f412e451"
+    ],
+    "number": 8992763,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Extend setTabStates API and Expose Per-Tab Indicator Info"
+  },
   "chromium%2Fsrc~8993733": {
     "comment_ids": [],
     "message_ids": [
@@ -2307,5 +2320,18 @@
       "1550299": 1
     },
     "subject": "[Focus] Register What's New Module for TabGroupsFocusing"
+  },
+  "chromium%2Fsrc~8993747": {
+    "comment_ids": [],
+    "message_ids": [
+      "d411ac715c21367745740bc08a846ebb519aa260",
+      "f2bacd418b4a536ed01a38caa791aca034b66a58",
+      "dc07b52e14867428ee9c85e9f4abea26c90bc871",
+      "12ef1acbc1bf802db8091fd5ca5b2b0d9f6329f9"
+    ],
+    "number": 8993747,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Plumb Agent Tab Alerts and Render Badge in AlertIndicatorButton"
   }
 }
