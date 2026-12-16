@@ -2403,7 +2403,9 @@
       "6a79b42ad570ae75e01b8002bd2ee26d876c6f99",
       "a22bce2ac13db09521c771604baa96adef9965e8",
       "29f307a56b1d0f933ed2ca00e9090157cbc5ed30",
-      "6196bbcfba0e8363105983c5d799d40e3d603fcf"
+      "6196bbcfba0e8363105983c5d799d40e3d603fcf",
+      "fb618a87ee71304fb7f764287ebbce4a8c4f1706",
+      "a257fffedeec8f2c89c6dc45ac71f2d7df2d11bf"
     ],
     "number": 8993747,
     "plus_ones": [],
@@ -2448,5 +2450,58 @@
       "1510672": 1
     },
     "subject": "[Agents] Improve Tab Agent Activity Contrast and Alpha"
+  },
+  "chromium%2Fsrc~8998591": {
+    "comment_ids": [],
+    "message_ids": [
+      "ba835e61fd3186ce84ae61282a109cc05739063a",
+      "9f861ebbefd7682fe521d87bbd1b836c80649100"
+    ],
+    "number": 8998591,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Extract Shared AgentTabBadgePainter From AlertIndicatorButton"
+  },
+  "chromium%2Fsrc~9000123": {
+    "comment_ids": [],
+    "message_ids": [
+      "6a74f10b44133201b58d57f7bc189ea980ac120b"
+    ],
+    "number": 9000123,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Render Agent Indicator Badge Styling Around Tab Favicon"
+  },
+  "chromium%2Fsrc~9002835": {
+    "comment_ids": [],
+    "message_ids": [
+      "a93f1b51e3db1e12b820dae23b4790a6bad9a091",
+      "f98c52c7890419592b6f754884f7a714be34f466",
+      "8e3cddcba401829614a794c116f6c58da3631e3f"
+    ],
+    "number": 9002835,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Move Agent Side Panel Position to Dedicated Preference"
+  },
+  "chromium%2Fsrc~9003259": {
+    "comment_ids": [],
+    "message_ids": [
+      "f722aa9402f923823d6dd6e36b5e308f85c813a8"
+    ],
+    "number": 9003259,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Render Left-of-Favicon Agent Indicator in Unified TabView"
+  },
+  "chromium%2Fsrc~9004115": {
+    "comment_ids": [],
+    "message_ids": [
+      "3baa72183dae6eb5f39c21b955df6fb43cae5e79"
+    ],
+    "number": 9004115,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add Configurable Per-Tab Indicator Style Preference and UI"
   }
 }
