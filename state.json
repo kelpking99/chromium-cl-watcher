@@ -2304,12 +2304,15 @@
       "4b2bac2a2166a1c70280b63b46e99f4390a587f8",
       "74e984cc10e03cf2783946529a64666f7531a92a",
       "22e06b8cd50f0b50018cfd5695645fddae92d372",
-      "a052c66edac34aa88d18bd5fde64ebd2a8b91fd0"
+      "a052c66edac34aa88d18bd5fde64ebd2a8b91fd0",
+      "3cc852184fa202b097bee5954e93e2b8b81d3eb1",
+      "3954c6d53341fc1e154d0d977e8449c9e1b1d5a4",
+      "8e78867bc42d0324dd33ed91ac578067a9a7e3aa"
     ],
     "number": 8992763,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[Agents] Extend setTabStates API and Expose Per-Tab Indicator Info"
+    "subject": "[Agents] Extend Agent Tab API and Expose Per-Tab Indicator Info"
   },
   "chromium%2Fsrc~8993733": {
     "comment_ids": [],
@@ -2345,7 +2348,9 @@
       "bfd65208b4402e0b9a4154e9220a02088f976f0a",
       "9077aef6ba63f39c3612a668541b137a095251a7",
       "204c13870fd9db79e250e5fb762d48f2a5835d94",
-      "8a6dcd80dde777eea1073e3fe1b806cb9acd1ab4"
+      "8a6dcd80dde777eea1073e3fe1b806cb9acd1ab4",
+      "31739725ac8f0c80826b2ff96e32085a8d60d0f9",
+      "91dc4ab75aba3a833509ec6455555a092fce1a04"
     ],
     "number": 8993747,
     "plus_ones": [],
