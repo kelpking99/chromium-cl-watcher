@@ -2480,12 +2480,18 @@
       "6a74f10b44133201b58d57f7bc189ea980ac120b",
       "1edcfd465431bc15ddd96b7497079c58d9644460",
       "6409b32a404d17647955f552ac6050011e0927ee",
-      "34a3da46544df1a1ee6bb78d7f1f9dca08d44e27"
+      "34a3da46544df1a1ee6bb78d7f1f9dca08d44e27",
+      "c72568f697a5a9bb56a91c424a9e043d13cca3a6",
+      "7722f9d589d858f1dcd99fe6f3c9adf3cf6080bd",
+      "3a9b91614fceb6a1ce84067402c88a6d2b8e5307",
+      "373300be197b8ce60ee01bf40d5511bb5cefa998",
+      "ba408128b940367cffb5ae16672a4f79ecf00171",
+      "0cdf3eaa752184dfb04fb42c6625e3b73833263c"
     ],
     "number": 9000123,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[Agents] Render Agent Indicator Badge Styling Around Tab Favicon"
+    "subject": "[Agents] Render Favicon Badge and Gate Tab Glow on Around-Tab Option"
   },
   "chromium%2Fsrc~9002835": {
     "comment_ids": [],
