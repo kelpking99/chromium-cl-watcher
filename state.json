@@ -2513,7 +2513,9 @@
       "09a6b630c31eb8293a499cb79b4d9e12c464c13a",
       "f8a3a15f2f228ac3a9ca5ca980589cf3ff18990b",
       "688951535571d57c45bb847fff7fee26f4e5a199",
-      "d1ff27b4dd71666153971e1d3fe6c002d4fb0ad7"
+      "d1ff27b4dd71666153971e1d3fe6c002d4fb0ad7",
+      "06be96733ccbd5cf5c81523c72881afacef2c3b1",
+      "2cba0ce42bed974d2dd5fdd29da879cb4f05775a"
     ],
     "number": 9000123,
     "plus_ones": [],
@@ -2591,5 +2593,17 @@
       "1510672": 1
     },
     "subject": "[Agents] Add Configurable Per-Tab Indicator Style Preference and UI"
+  },
+  "chromium%2Fsrc~9009293": {
+    "comment_ids": [],
+    "message_ids": [
+      "61e3057e4688a5aba3fe23809a6464728ff75f19",
+      "ede93c666910fd31b3497ca336bda519b2ff96ab",
+      "01b2c36bed9ed3a9ac400d196edf075108eca553"
+    ],
+    "number": 9009293,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add Follow Gemini Button Entry Point Position Option"
   }
 }
