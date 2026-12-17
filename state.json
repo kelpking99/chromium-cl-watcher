@@ -2467,11 +2467,14 @@
       "9f861ebbefd7682fe521d87bbd1b836c80649100",
       "4bb63e75416a7b12953de54442c11ce3a5f61976",
       "a1ccbcb323179585bab103c2bc8d83ba8c6b8428",
-      "78fc475843eae3004b4db6819ea7d1908d0f4c4f"
+      "78fc475843eae3004b4db6819ea7d1908d0f4c4f",
+      "ac4a71f089352dd26f4fd4d26f1045f503bbf876"
     ],
     "number": 8998591,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1510672": 1
+    },
     "subject": "[Agents] Extract Shared AgentTabBadgePainter From AlertIndicatorButton"
   },
   "chromium%2Fsrc~9000123": {
