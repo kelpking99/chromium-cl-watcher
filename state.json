@@ -2640,5 +2640,31 @@
       "1510672": 1
     },
     "subject": "[Agents] Add Follow Gemini Button Entry Point Position Option"
+  },
+  "chromium%2Fsrc~9019460": {
+    "comment_ids": [],
+    "message_ids": [
+      "4dc482c6851cc8057d38b8bf0482d99e9cf507cb",
+      "ee77589ba3e5ed4101a817e4491503009ec36d31",
+      "369fd5e21415e2ed2b0121a46ea85bbd3d789a74",
+      "92466ed786fd48ba227f2649d7a761f8414f54c2"
+    ],
+    "number": 9019460,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Invalidate Immersive Overlay Views on Frame Color Changes"
+  },
+  "chromium%2Fsrc~9021190": {
+    "comment_ids": [],
+    "message_ids": [
+      "94d8b809eaa95a6e67bfc8d16a91aa313aa87da5",
+      "717dd1f8eb3f2e66468ad5f2c82ef2cdd21d10a1",
+      "14ce82cfcb32e74a4207043bb90029d961aca041",
+      "f6006c550d6c9ddf959d9f0c8e9572bc45565a3f"
+    ],
+    "number": 9021190,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Enable Partial Raster With Zero-Copy Behind Kill Switch"
   }
 }
