@@ -2747,6 +2747,17 @@
     "review_votes": {},
     "subject": "[Agents] Reconcile AgentToolbarButtonsContainer Buttons in Place"
   },
+  "chromium%2Fsrc~9026167": {
+    "comment_ids": [],
+    "message_ids": [
+      "44946547f47092e15ae8324c2fcd5493c731f4ee",
+      "5b6a0b7a2bc1d620b53d1ddd1013e23fb7de1981"
+    ],
+    "number": 9026167,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add Per-Agent Pin Pref and Filter Agent Buttons Container"
+  },
   "chromium%2Fsrc~9026578": {
     "comment_ids": [],
     "message_ids": [
@@ -2797,6 +2808,28 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[Focus] Reject Moving Ephemeral and Removal-Locked Tab Groups"
+  },
+  "chromium%2Fsrc~9027720": {
+    "comment_ids": [],
+    "message_ids": [
+      "1d7f1a22f54b986a37e94921b48e98c788089330",
+      "a656d6e04583fe1d2af7f1a8acdddb6767fa7527"
+    ],
+    "number": 9027720,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Focus Side Panel on Replace and Cancelled Close"
+  },
+  "chromium%2Fsrc~9028040": {
+    "comment_ids": [],
+    "message_ids": [
+      "534ac9740e23fd31b23ed19cbfac309b3e67d23e",
+      "99293270912057eec42ae06cd63af5220fa9fdaa"
+    ],
+    "number": 9028040,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add Multi-Agent Manage Agents Submenu to System Context Menu"
   },
   "chromium%2Fsrc~9028548": {
     "comment_ids": [],
