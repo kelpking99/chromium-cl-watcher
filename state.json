@@ -2647,12 +2647,18 @@
       "4dc482c6851cc8057d38b8bf0482d99e9cf507cb",
       "ee77589ba3e5ed4101a817e4491503009ec36d31",
       "369fd5e21415e2ed2b0121a46ea85bbd3d789a74",
-      "92466ed786fd48ba227f2649d7a761f8414f54c2"
+      "92466ed786fd48ba227f2649d7a761f8414f54c2",
+      "dddc8dc8ee544820722d5d3b2adb551987d083e9",
+      "ccdf42d0e347efa1844807bd0f4fad0ae2a70b20",
+      "cf2616e2aaecb09953c3492e43f6bedf96aa5f0d",
+      "98ffbc5c55b8da28c4cb2640863256a5acf71458",
+      "59163313dee52174dfe9d45b2485238d8fb185d9",
+      "282bc7d0188c00a49a9c6239a04434a748826875"
     ],
     "number": 9019460,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "Invalidate Immersive Overlay Views on Frame Color Changes"
+    "subject": "Invalidate TabContainerOverlayViewMac on Frame Color Changes"
   },
   "chromium%2Fsrc~9021190": {
     "comment_ids": [],
@@ -2666,5 +2672,19 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "Enable Partial Raster With Zero-Copy Behind Kill Switch"
+  },
+  "chromium%2Fsrc~9026578": {
+    "comment_ids": [],
+    "message_ids": [
+      "2807fe1ac1e4aba003017f9b2ef144305445a917",
+      "6b451634367b0e78924119b1266a1525d73efe2a",
+      "2ba1b2d9ada86f6084740af67bc1e731b173495a",
+      "2987c220dfaa8b01d6e38692ff13ba78add01606",
+      "f6347bc37ed43eb4b4c8a58fe9dae94179993fa8"
+    ],
+    "number": 9026578,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Invalidate TopContainerView on Activation in Immersive Overlay"
   }
 }
