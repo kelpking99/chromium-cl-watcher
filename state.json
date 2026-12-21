@@ -2700,6 +2700,26 @@
     },
     "subject": "Enable Partial Raster With Zero-Copy Behind Kill Switch"
   },
+  "chromium%2Fsrc~9026079": {
+    "comment_ids": [],
+    "message_ids": [
+      "aba5834e0a1af8b614a176a8bd84afc20e57eb05"
+    ],
+    "number": 9026079,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Collapse WebUIGlicControl to Icon-Only Under kAgents"
+  },
+  "chromium%2Fsrc~9026093": {
+    "comment_ids": [],
+    "message_ids": [
+      "bcf57963b646f9122bffce0872f730c9f531ff8a"
+    ],
+    "number": 9026093,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Reconcile AgentToolbarButtonsContainer Buttons in Place"
+  },
   "chromium%2Fsrc~9026578": {
     "comment_ids": [],
     "message_ids": [
@@ -2720,11 +2740,27 @@
       "93105ecf8560984fe05b076e97876ae17e5c8fe4",
       "f88a6773664759d65e2759aedbdbc7224959deb7",
       "eb95cd64b01cbda85b7f76ceeccbc9189aad6aef",
-      "8edb585321429d8e893c9b0112f0bd388b98d1df"
+      "8edb585321429d8e893c9b0112f0bd388b98d1df",
+      "4b96b96f203d79d6eab112992410f8250a5e5c65",
+      "c85a6d674db6b8d94dab3d26ae6a96a30ec6d0a9",
+      "d68305877d3e76a30cd40ca5d48ee1c61460e718"
     ],
     "number": 9026578,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1509877": 1
+    },
     "subject": "Invalidate TopContainerView on Activation in Immersive Overlay"
+  },
+  "chromium%2Fsrc~9027523": {
+    "comment_ids": [],
+    "message_ids": [
+      "973c5fa7f39430ab34913b727d167ee5c3742876",
+      "95000453cb526f1a3f34dd9f8d322e7c17021473"
+    ],
+    "number": 9027523,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Focus] Reject Moving Ephemeral and Removal-Locked Tab Groups"
   }
 }
