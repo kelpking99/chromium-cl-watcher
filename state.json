@@ -2714,11 +2714,14 @@
       "7d5d033a268bd385d2c3383beb77a89643b35907",
       "2e2a94a77881d2db218e330c1d37ce14eadd4787",
       "477d0247516b331bdb33d1184b4d8138f86f159d",
-      "ea7be2c93896fc04745f09a471507341adb86ba0"
+      "ea7be2c93896fc04745f09a471507341adb86ba0",
+      "9a83ca65dff99ef639fcff66b4718d6a13f32e36"
     ],
     "number": 9026079,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "3526110": 1
+    },
     "subject": "[Agents] Collapse WebUIGlicControl to Icon-Only Under kAgents"
   },
   "chromium%2Fsrc~9026080": {
