@@ -2928,11 +2928,14 @@
       "b43fe5da6c905f8dff0fbfff3652a8910d0277f3",
       "3965a5d3b7753d121b903f71366e6fa53c7bf407",
       "83dc32ae9dcbad4cbd9f337e29d1acdee3c48669",
-      "3f9a4fb03f2dcdf08b27e251ecb7884305fa67a2"
+      "3f9a4fb03f2dcdf08b27e251ecb7884305fa67a2",
+      "bf38d0f467de9e951dfab4aef9630769c992f389"
     ],
     "number": 9028548,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "3526110": 1
+    },
     "subject": "[Agents] Focus Co-Browse Side Panel WebContents on Open"
   },
   "chromium%2Fsrc~9028558": {
