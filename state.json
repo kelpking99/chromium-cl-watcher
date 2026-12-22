@@ -2854,11 +2854,14 @@
       "7bb1c690f0dbf7d897b4b1f2c1c14a6b7caac08d",
       "d64046e619b987ba6e5869c086229930703f2189",
       "b2286b213733aac338fd764d84673f02b8059599",
-      "e97bb571db25f107408ae8a8af205b95b48126cf"
+      "e97bb571db25f107408ae8a8af205b95b48126cf",
+      "35124517c0a95b5a8bd639d887e4e57d5241745a"
     ],
     "number": 9027523,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1549274": 1
+    },
     "subject": "[Focus] Reject Moving Ephemeral and Removal-Locked Tab Groups"
   },
   "chromium%2Fsrc~9027720": {
