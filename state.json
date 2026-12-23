@@ -3076,6 +3076,19 @@
     },
     "subject": "Reland \"[Agents] Add Per-Agent Pin Pref and Filter Agent Buttons Container\""
   },
+  "chromium%2Fsrc~9046631": {
+    "comment_ids": [],
+    "message_ids": [
+      "232f397f74d8ad09cf743b2f14c7e055f5480ab4",
+      "12883aa1ed26df3d54552636b5c7f40627bea811",
+      "91a8e186879860dee61e2414457a64bc7e18e413",
+      "60e0e977d90f2fe37e7df58cd5e2ff7e4f754f4e"
+    ],
+    "number": 9046631,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Focus] Hide Ephemeral Tab Groups From Extensions"
+  },
   "chromium%2Fsrc~9047550": {
     "comment_ids": [],
     "message_ids": [
@@ -3091,7 +3104,9 @@
       "14da75c7a3cd2a5e3c6635713c377945d005eae1",
       "b929941d732f18505aa28fa350b6cdd7189bc39b",
       "a8e528212b06d490893ca5f9f2f5360c4a9f76d4",
-      "a545aefe84226da4c41caa47647b2f6eab721ab7"
+      "a545aefe84226da4c41caa47647b2f6eab721ab7",
+      "b23de3b4722e7269191f07cf2828f2c3008d306f",
+      "b28dcb2617f4a79cc5e85570ca4c491605a824f8"
     ],
     "number": 9047550,
     "plus_ones": [],
@@ -3104,7 +3119,9 @@
       "cba643527fa28f1ebaadc4f7d6755eb4275b7d0e",
       "d285b23ecaa0a998d56a74281d5ce86001271e91",
       "b173eabc2bd5d69b4466a53bb9bf0d4fbe574a90",
-      "b14b5385fbfb6b31f4ff623696effd021890bf5d"
+      "b14b5385fbfb6b31f4ff623696effd021890bf5d",
+      "28b102a3b4e4ea58dbb4207b95c159b38c333c50",
+      "669f9965ea336acb6e4f5c3c3d6adfed134833fb"
     ],
     "number": 9047571,
     "plus_ones": [],
