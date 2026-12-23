@@ -3102,6 +3102,64 @@
     },
     "subject": "Reland \"[Agents] Add Per-Agent Pin Pref and Filter Agent Buttons Container\""
   },
+  "chromium%2Fsrc~9043160": {
+    "comment_ids": [],
+    "message_ids": [
+      "3b84e2e8ac662780002cd065317d8f8c856f35d4",
+      "7566c038ed04c5957b58fd65db9decc1c17cc361",
+      "b927d4fd45b92d5595b5c8c67dc5e8e22062e254",
+      "d589a8f089de19177d761b61560dfa06abf45973",
+      "491400cf5f041e7e701b736f0c4bc6544dd60e87",
+      "ddcc25fc83811c6f26b9a287c3502e3ce22a57d1",
+      "993a9fde30ad9bd96e5ceb0c4ce80beb464a4153"
+    ],
+    "number": 9043160,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add AgentButtonsState Mojo Model and Control"
+  },
+  "chromium%2Fsrc~9043657": {
+    "comment_ids": [],
+    "message_ids": [
+      "85924f3d2b23fb70e31b49a8f0d5593f8b89e520",
+      "d2ffa97958c19f071308b59311b06db8c558b058",
+      "c2b1bbe0d80500b923b340c3c69644052b6ef006",
+      "17894d92dc64367c96d6d506513f883794705bc5"
+    ],
+    "number": 9043657,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add WebUI Toolbar Agent Buttons Container"
+  },
+  "chromium%2Fsrc~9045534": {
+    "comment_ids": [],
+    "message_ids": [
+      "f7db38744ca609e037e7d2dd22a0d16db080f46c",
+      "f03e4b0fddc48b346c5069989bb49f91485fb97a",
+      "01a17a3083db70da46d51bde9f2de2a82e0d6d60",
+      "aaef9aae5bd26af41d30b827a29c8c988191b64d",
+      "7caecab1665772469f73c86445b3ea16778d9f41",
+      "ab017f35eda9c1a3e271f3b6ed2a80be3973b9b4",
+      "a8822525a09dfdeae99754f35070052030ef15f9"
+    ],
+    "number": 9045534,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add Agent Button IPC and Flyout Lifecycle"
+  },
+  "chromium%2Fsrc~9045559": {
+    "comment_ids": [],
+    "message_ids": [
+      "8b34df51bcfd42d5030038cc964c47ca005e37f8",
+      "f8ff37f869e842631a4900b56f4c2b3bdecaca1e",
+      "d8ff529930fcf23d425556965f5b3a4b980e7610",
+      "d24875bac145524f54b41ccb2217cbb0d253bcb0"
+    ],
+    "number": 9045559,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add WebUI Toolbar Agent Button Lit Element"
+  },
   "chromium%2Fsrc~9046631": {
     "comment_ids": [],
     "message_ids": [
@@ -3118,6 +3176,18 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[Focus] Hide Ephemeral Tab Groups From Extensions"
+  },
+  "chromium%2Fsrc~9047173": {
+    "comment_ids": [],
+    "message_ids": [
+      "384d487fadcf8460a49bbd95337ace12bdc78f7c",
+      "5ac65b45499402dd26a8f10b95746e77b2d9860b",
+      "3b3ed86a35ccccc0903bcf3e409608a6c55c571a"
+    ],
+    "number": 9047173,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Extract Shared Agent Button Click Dispatch Helper"
   },
   "chromium%2Fsrc~9047550": {
     "comment_ids": [],
@@ -3151,11 +3221,41 @@
       "b173eabc2bd5d69b4466a53bb9bf0d4fbe574a90",
       "b14b5385fbfb6b31f4ff623696effd021890bf5d",
       "28b102a3b4e4ea58dbb4207b95c159b38c333c50",
-      "669f9965ea336acb6e4f5c3c3d6adfed134833fb"
+      "669f9965ea336acb6e4f5c3c3d6adfed134833fb",
+      "6b5c7dccbfce69a9eb9fd4e1d8cb7bc0cb2a55f2",
+      "5b1882e419563864282ea2d911847152e5d2f795",
+      "550c536debdd92b4cacac18c1636c4db4d26ddec",
+      "1e3c6211f9a06cddff1fc14f768118105cd55495"
     ],
     "number": 9047571,
     "plus_ones": [],
     "review_votes": {},
     "subject": "[CUJ] Fix Desktop Downloads, Split View, and Reading Mode Telemetry"
+  },
+  "chromium%2Fsrc~9047972": {
+    "comment_ids": [],
+    "message_ids": [
+      "db0d77147a7e04aedc47546a1bd9552b02244499",
+      "7739893387da3003a08137c6acc2289b4945f70a",
+      "c1b2d25b40edad0719147c7c0170efcd7e65f0c1",
+      "612f5661973ddc1c107f712899e95bc1f147d679",
+      "14e8ee8c29cc9c0ce927a5a81bc6a59a83bd4acb"
+    ],
+    "number": 9047972,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Wire WebUIAgentButtonsControl into ToolbarView"
+  },
+  "chromium%2Fsrc~9048074": {
+    "comment_ids": [],
+    "message_ids": [
+      "482634fd5a54b683f9d9eb8190706a42a3044ca7",
+      "53b3c6e5d1586630f4ccdae4928bb97b1f295969",
+      "54fb20ef6e8919d9e345ac8a7cff1935eb60acaa"
+    ],
+    "number": 9048074,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Enable WebUI Agent Buttons in Full WebUI Toolbar"
   }
 }
