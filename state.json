@@ -3173,6 +3173,18 @@
     "review_votes": {},
     "subject": "[Agents] Add Agent Button IPC and Flyout Lifecycle"
   },
+  "chromium%2Fsrc~9045535": {
+    "comment_ids": [],
+    "message_ids": [
+      "f95808f185d3d961c3f54fdc477ddc4f1a579b33",
+      "d8bd30ce501a7b3d2fed8c2f4c00513689a059da",
+      "26c4c3e7c121089a8bcbae8149be567c9c65a3e0"
+    ],
+    "number": 9045535,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "Avoid TabTitle layout cascades and defer hover card formatting"
+  },
   "chromium%2Fsrc~9045559": {
     "comment_ids": [],
     "message_ids": [
