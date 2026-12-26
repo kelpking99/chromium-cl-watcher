@@ -3343,5 +3343,17 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[Agents] Enable WebUI Agent Buttons in Full WebUI Toolbar"
+  },
+  "chromium%2Fsrc~9051032": {
+    "comment_ids": [],
+    "message_ids": [
+      "3c599e31d7c5de6f69637b64d755a7a9e5b06869",
+      "efa11287d12b3e7101480f31dcbea9e44d75e64e",
+      "43fc5afdc341653df099d49db8f9d37c53128d49"
+    ],
+    "number": 9051032,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Focus] Stop crashing when detaching a focused non-group tab"
   }
 }
