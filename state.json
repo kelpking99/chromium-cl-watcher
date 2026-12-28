@@ -2753,7 +2753,9 @@
       "8e67b442d1d8a8edd91da91b39abf2bc88b09466",
       "e0b50365a424060324ff3c266522c76725bfc54a",
       "c8dce68d6690b1084c63b858041f0a869f74acf6",
-      "605943a6502d1fd7e48f79b267dac47e403334b2"
+      "605943a6502d1fd7e48f79b267dac47e403334b2",
+      "f5a6d37872448fedde97e707e6c66c5f285a4a40",
+      "1252e6bc50805252048386b99457d034cdf73344"
     ],
     "number": 9026080,
     "plus_ones": [],
@@ -3196,12 +3198,15 @@
       "d5ce880d7212d9de51ba9b860e49fc1f050ca6e7",
       "9acc6f97ae35ff7ec6699e16be288065dd2411cb",
       "719f26b9baa1914aad50651d38443008474cb874",
-      "a8e8cff8d0681c03d9c4d71ad982c15be2141dba"
+      "a8e8cff8d0681c03d9c4d71ad982c15be2141dba",
+      "16f589c35c4edd5f63cba752fcbc6323db9def1f",
+      "b83c55cd814fa6c3f967e8da020cf9a96678d73d",
+      "01c0b25253aaf639e2a92d9fd80aeb2f3addb06e"
     ],
     "number": 9045534,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[Agents] Add Agent Button IPC and Flyout Lifecycle"
+    "subject": "[Agents] Add Agent Button Interaction IPCs to ToolbarUIService"
   },
   "chromium%2Fsrc~9045535": {
     "comment_ids": [],
@@ -3462,5 +3467,18 @@
       "1348395": 1
     },
     "subject": "[Agents] Add Per-Agent Pin Toggle to Agents Settings"
+  },
+  "chromium%2Fsrc~9055162": {
+    "comment_ids": [],
+    "message_ids": [
+      "f1a279d590b2fa5098e5ded9b6ca988751b02981",
+      "b8fb92b2d4f9d2747187e78ea85526c12b87421c",
+      "547efe45f6683c1a54d1341ce4ba2bf75abeb706",
+      "150593ccc56fe71aa9f7413fa59b5e75e8ab06f3"
+    ],
+    "number": 9055162,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add Flyout Lifecycle to WebUIAgentButtonsControl"
   }
 }
