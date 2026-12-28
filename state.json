@@ -2638,7 +2638,9 @@
       "40bc7d9ccc17a4595d34e4faf606a534e61114ae",
       "8c8660add996d4ee8de49aa4a23d32b5bfb0ff52",
       "122204233407c180991a5d42d486aa60b41cdc1c",
-      "f71bc0f0ffcf33aa560a5d5fe00701f80879c33c"
+      "f71bc0f0ffcf33aa560a5d5fe00701f80879c33c",
+      "9e89717fa93f5d2b9a2d93de7343f4aab39c20c9",
+      "1bf545b24954cafbcb97f65c91edfaf2e5dc87ea"
     ],
     "number": 9009293,
     "plus_ones": [],
@@ -3406,6 +3408,18 @@
       "1296277": 1
     },
     "subject": "[Focus] Stop crashing when detaching a focused non-group tab"
+  },
+  "chromium%2Fsrc~9053172": {
+    "comment_ids": [],
+    "message_ids": [
+      "8310f529a5a324edb7ae3beb8011be61aaca610f",
+      "ec63403abf342af4d4bd9ed86b295ac51bb7ed81",
+      "268f1d2440ca1f65a04d4835a4eb07eda6421d5f"
+    ],
+    "number": 9053172,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Focus] Fix tab drag attach, revert, and teardown crashes"
   },
   "chromium%2Fsrc~9054522": {
     "comment_ids": [],
