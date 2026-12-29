@@ -2756,14 +2756,17 @@
       "605943a6502d1fd7e48f79b267dac47e403334b2",
       "f5a6d37872448fedde97e707e6c66c5f285a4a40",
       "1252e6bc50805252048386b99457d034cdf73344",
-      "4b6dfbaa89c8536b580b0566be03a9949ad25eef"
+      "4b6dfbaa89c8536b580b0566be03a9949ad25eef",
+      "c6a32fe90f86ca4253995e65ab4d8edce8d674bc",
+      "2142a448ce2eb4b9f7561d6657b7ba1d2295e60f",
+      "18bba1dceb76933bcdb9c74eab96cc2c1a7d5b7f"
     ],
     "number": 9026080,
     "plus_ones": [],
     "review_votes": {
       "3526110": 1
     },
-    "subject": "[Agents] Support Rect Anchors in AgentFlyoutBubbleController"
+    "subject": "[Agents] Support BubbleAnchor in AgentFlyoutBubbleController"
   },
   "chromium%2Fsrc~9026093": {
     "comment_ids": [],
