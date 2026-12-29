@@ -2759,7 +2759,8 @@
       "4b6dfbaa89c8536b580b0566be03a9949ad25eef",
       "c6a32fe90f86ca4253995e65ab4d8edce8d674bc",
       "2142a448ce2eb4b9f7561d6657b7ba1d2295e60f",
-      "18bba1dceb76933bcdb9c74eab96cc2c1a7d5b7f"
+      "18bba1dceb76933bcdb9c74eab96cc2c1a7d5b7f",
+      "e5d01f98eed586640e9e620262b3ac76c2084849"
     ],
     "number": 9026080,
     "plus_ones": [],
@@ -3317,7 +3318,8 @@
       "b53adbcd68cdb2c637fc86c2194687c7a79e507f",
       "20fe0a02858b4728377776cb32018f81cc146ac2",
       "7870c40ee5597178b9ef1c4490e6c72270331d20",
-      "0e99d5402df7afafea2e378414066feb9b64407e"
+      "0e99d5402df7afafea2e378414066feb9b64407e",
+      "026e77d36696e1e0c20cd60e3b3d8795167093aa"
     ],
     "number": 9047173,
     "plus_ones": [],
@@ -3479,12 +3481,17 @@
       "59aac7471a683b762840e11fd9f51d325efd360f",
       "455c8f1c1aa9c5d05d1447a91e64cf2bc6bf833b",
       "c4f12892fc99ac5efc126c39ee45ba4aabd3f0a3",
-      "af3be78cbb0cae6c52b8ccff9ec7b377696d72e3"
+      "af3be78cbb0cae6c52b8ccff9ec7b377696d72e3",
+      "00465cffd188a64296e40b57a5d63a7e80b57706",
+      "08dc81ffcd9d5265f862e9f43e0412184059334a",
+      "3ffa45faf6f7c981f76f9f9fcd112183ca31ea77",
+      "b388d2325ea9eb3c904e03cfc18e100ef4861574",
+      "0de4b1792b7990c5d6edd1ddf71da30d77e94fca"
     ],
     "number": 9053172,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[Focus] Fix tab drag attach, revert, and teardown crashes"
+    "subject": "[Focus] Fix tab drag attach crashes in focus mode"
   },
   "chromium%2Fsrc~9054522": {
     "comment_ids": [],
