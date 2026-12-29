@@ -3268,7 +3268,8 @@
       "e2a829f69c251387721ac430381446c6179ac619",
       "d6b96c36009020be4049ff8e40086511e239e670",
       "3beb273915caa2dd7dceb9c0e083d393be78e1bb",
-      "cc67eb7022da30984f203119c83df26054c7a4ba"
+      "cc67eb7022da30984f203119c83df26054c7a4ba",
+      "a4c627c65a77850907c7807c9ee15107af98e2ed"
     ],
     "number": 9045534,
     "plus_ones": [],
@@ -3654,12 +3655,13 @@
       "19d0f1292e2acfc4d9f16904fdacf71940af0e71",
       "44eefe9d444edd3af172a75a4bac8550b5c67b9f",
       "bb6da53edd4ea5f84328ede7cf23351ce30f377c",
-      "a54dce104da7e68a6c0e9637fd4046ad94bc52bf"
+      "a54dce104da7e68a6c0e9637fd4046ad94bc52bf",
+      "8a2dae8f0d85fde3e0407b7730f9ac0595a26349"
     ],
     "number": 9055162,
     "plus_ones": [],
     "review_votes": {},
-    "subject": "[Agents] Add Flyout Lifecycle to WebUIAgentButtonsControl"
+    "subject": "[Agents] Add Flyout Anchoring and Click Handling to WebUI Agent Control"
   },
   "chromium%2Fsrc~9056399": {
     "comment_ids": [],
@@ -3708,5 +3710,17 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[CUJ] Target active matching window for download completion events"
+  },
+  "chromium%2Fsrc~9058374": {
+    "comment_ids": [],
+    "message_ids": [
+      "5322aa1e8b212d21b9cfa841053b6b33bf554fcb",
+      "3ef4ae18308dd1fbfdfc573c31958df873a32ccc",
+      "038f6b0f38261a0e11a47f5ad64f142616257c89"
+    ],
+    "number": 9058374,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Add Hover Timers and Reconciliation to WebUI Agent Control"
   }
 }
