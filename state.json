@@ -3195,7 +3195,11 @@
       "14cde43846e8fb75fed42a691d2d34460c046e58",
       "ef7adc832c2b33d41678bc834050471d09b4d14e",
       "b982dd61aaf00828e3c77be19d21338678c02ffe",
-      "9313e7266052b5984d1ce41e5817352aa24e786c"
+      "9313e7266052b5984d1ce41e5817352aa24e786c",
+      "1ba4f03ba196eab7ff897b8eabb22522f6011a95",
+      "19b4a35c11c98b258b717349915e3f20ba540fb0",
+      "d7825b59defcefcc833ae16ab4e82bd476584237",
+      "d2dc39a29f25fd749d88812a57ecf330b0b569a7"
     ],
     "number": 9043160,
     "plus_ones": [],
@@ -3340,11 +3344,14 @@
       "90f4d7acb94572b8a5e6ad5fdb7648087a77df35",
       "1bce102bc4dcc58497ad93a4c644c630316e942f",
       "a57ceb4c18ca4b28f9ca064a41137d94beaac393",
-      "6f4d0bd143cfd298f7fa5272bd4456f03e479743"
+      "6f4d0bd143cfd298f7fa5272bd4456f03e479743",
+      "da07de600844ad4f9fe92c56c0e9b727386f4fc4"
     ],
     "number": 9046631,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1549274": 1
+    },
     "subject": "[Focus] Hide Ephemeral Tab Groups From Extensions"
   },
   "chromium%2Fsrc~9046694": {
