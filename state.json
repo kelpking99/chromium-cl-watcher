@@ -3806,5 +3806,19 @@
     "plus_ones": [],
     "review_votes": {},
     "subject": "[Agents] Typemap Customize Toolbar Agent Settings Enums"
+  },
+  "chromium%2Fsrc~9058919": {
+    "comment_ids": [],
+    "message_ids": [
+      "351ecb5ab4dc2e600c41ca00d9c4eb9b4d3ce1d4",
+      "f6299d21a738b5ad5599506a819dd7900899caf2",
+      "2b4f185a605079df023c70a38e390dcf0ec72783",
+      "821ce27934a2dee01cea39f53bf9070166f1f743",
+      "19719aa3d583c2fc565633b069bab86e95e32664"
+    ],
+    "number": 9058919,
+    "plus_ones": [],
+    "review_votes": {},
+    "subject": "[Agents] Only Show Manage Agents in System Menu When in Tab Strip"
   }
 }
