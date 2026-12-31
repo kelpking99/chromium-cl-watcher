@@ -3371,11 +3371,15 @@
       "3f415bdcf13f3e97abe5ea5d24b28e4107f1d393",
       "ba4fec0da70e007393e692414c60c0f48e54a53c",
       "bf697c33cf77a4992c4477d49e45d0c93c32cd37",
-      "07a66f4fbd449e71fad8f1579a89681e4941ab89"
+      "07a66f4fbd449e71fad8f1579a89681e4941ab89",
+      "eaf470b5079051f0c2cb9eab701a715a4083f9b8",
+      "6baeb19cc98f009e2daa9c10b183e10bfadc521d",
+      "42bb64ef80bc6a03459f2f38579e8336015c99d8"
     ],
     "number": 9046631,
     "plus_ones": [],
     "review_votes": {
+      "1527467": 1,
       "1549274": 1
     },
     "subject": "[Focus] Hide Ephemeral Tab Groups From Extensions"
