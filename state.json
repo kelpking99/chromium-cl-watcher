@@ -3831,11 +3831,14 @@
       "46486ca77a51e1f91258d98f32a4e9d18940330c",
       "4fd8db677d75e92cc29e8eadccf2163f4da4c381",
       "7e3d6ec414df103b7eeb45a7dac906023d85e892",
-      "30d6dbd187de6518c2fe4e45065ff1834a8a1f5a"
+      "30d6dbd187de6518c2fe4e45065ff1834a8a1f5a",
+      "5204a68e7c9b175c3f9cf68b15d2b6da9b98ffb7"
     ],
     "number": 9058919,
     "plus_ones": [],
-    "review_votes": {},
+    "review_votes": {
+      "1115906": 1
+    },
     "subject": "[Agents] Only Show Manage Agents in System Menu When in Tab Strip"
   }
 }
